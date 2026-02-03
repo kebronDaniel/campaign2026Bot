@@ -5,4 +5,4 @@ spring:
 telegram:
   bot:
     username: campaign26bot
-    token: 8429230962:AAGykGdU0Cpu5YROQX6zDvOtpjnZjKmjQqc
+    token: ${BOT_TOKEN}
