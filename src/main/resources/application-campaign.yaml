@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: campaign2026
+
+telegram:
+  bot:
+    username: campaign26bot
+    token: ${BOT_TOKEN}

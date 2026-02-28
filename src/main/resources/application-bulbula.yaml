@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: bulbulaTerritory
+
+
+telegram:
+  bot:
+    username: bulbulaTerritory
+    token: ${BOT_TOKEN}
+

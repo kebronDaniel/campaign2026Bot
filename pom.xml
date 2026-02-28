@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>org.spr</groupId>
-    <artifactId>campaign2026</artifactId>
+    <artifactId>TerritoryManager</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>campaign2026</name>
     <description>campaign2026</description>

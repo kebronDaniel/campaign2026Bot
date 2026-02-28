@@ -1,8 +1,4 @@
 spring:
   application:
-    name: campaign2026
+    name: territoryManager
 
-telegram:
-  bot:
-    username: campaign26bot
-    token: ${BOT_TOKEN}
