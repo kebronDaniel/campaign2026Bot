@@ -2,9 +2,20 @@ spring:
   application:
     name: bulbulaTerritory
 
+  datasource:
+    url: jdbc:h2:file:./data/campaign-db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
 
 telegram:
   bot:
-    username: bulbulaTerritory
+    username: bulbulaTerritoryBot
     token: ${BOT_TOKEN}
 
+links:
+  file: links-bulbula.json
