@@ -45,7 +45,7 @@ public class BaseBot extends TelegramLongPollingBot {
                             "3️⃣ ተመልሰው ወደ ቴሌግራሙ በመመልስ የተሰጦትን ክልል ቁጥር በመጻፍ ቦታውን ያግኙ";
             if (userInput.equalsIgnoreCase("/start") || userInput.equalsIgnoreCase("start")) {
                 // Special handling for /start
-                responseText = "https://www.google.com/maps/d/u/0/edit?mid=1k6TvrfYDaP9gETSCgofPDEWEQz4dsy4&usp=sharing"; // link you want to send for /start
+                responseText = linkService.resolveLink("start");
             } else if (userInput.equalsIgnoreCase("/help")) {
                 responseText= helpResponseText;
             } else {
