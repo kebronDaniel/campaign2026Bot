@@ -1,4 +1,9 @@
 spring:
   application:
     name: territoryManager
-
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-other: true
